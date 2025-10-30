@@ -1,0 +1,13 @@
+{
+    "name": "mirraa/innovation-portal",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Mirraa\\InnovationPortal\\": "src/"
+        }
+    },
+    "require": {
+        "mongodb/mongodb": "^1.16",
+        "phpmailer/phpmailer": "^6.10"
+    }
+}

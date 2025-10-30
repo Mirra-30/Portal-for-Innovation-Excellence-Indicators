@@ -1,0 +1,22 @@
+<aiml version="1.0.1" encoding="UTF-8">
+  <category>
+    <pattern>HELP</pattern>
+    <template>
+      I can assist you with submitting documents, checking your achievements, and providing feedback. 
+      Just ask your question, and I will do my best to help!
+    </template>
+  </category>
+  <category>
+    <pattern>HOW TO SUBMIT DOCUMENTS</pattern>
+    <template>
+      To submit a document, go to the 'Submit Document' section, fill in the details, and upload your file. 
+      If you need more help, just ask!
+    </template>
+  </category>
+  <category>
+    <pattern>HOW TO PROVIDE FEEDBACK</pattern>
+    <template>
+      You can provide feedback on documents by clicking the feedback button below each document in the 'All Documents' page.
+    </template>
+  </category>
+</aiml>

@@ -1,0 +1,18 @@
+<aiml version="1.0.1" encoding="UTF-8">
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hi! Welcome to the Innovation Portal. How can I help you today?</template>
+  </category>
+  <category>
+    <pattern>HI</pattern>
+    <template>Hello! Feel free to ask me anything about the portal.</template>
+  </category>
+  <category>
+    <pattern>GOOD MORNING</pattern>
+    <template>Good morning! How can I assist you?</template>
+  </category>
+  <category>
+    <pattern>GOOD EVENING</pattern>
+    <template>Good evening! What do you want to know about innovation?</template>
+  </category>
+</aiml>

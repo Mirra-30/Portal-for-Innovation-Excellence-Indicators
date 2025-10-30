@@ -1,0 +1,22 @@
+<aiml version="1.0.1" encoding="UTF-8">
+  <category>
+    <pattern>WHAT IS THIS PORTAL</pattern>
+    <template>
+      This portal tracks innovation and excellence indicators for students and staff. 
+      It helps you submit achievements, get feedback, and view leader badges.
+    </template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE PORTAL WORK</pattern>
+    <template>
+      Users submit documents and achievements. Admins review and provide feedback. 
+      You can like documents and get recognized with badges for your contributions.
+    </template>
+  </category>
+  <category>
+    <pattern>WHO CAN USE THIS PORTAL</pattern>
+    <template>
+      Both students and faculty members can use this portal to showcase their innovation-related activities.
+    </template>
+  </category>
+</aiml>

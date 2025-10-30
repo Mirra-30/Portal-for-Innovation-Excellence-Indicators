@@ -1,0 +1,6 @@
+<aiml version="2.0">
+    <category>
+        <pattern> DID I DELETE THE DOCUMENT? </pattern>
+        <template> Yes, your document has been deleted successfully. </template>
+    </category>
+</aiml>
